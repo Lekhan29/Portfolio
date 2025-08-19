@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lekhan Puhania — Portfolio</title>
+  <meta name="description" content="Lekhan Puhania — Web Developer & Designer. Clean, premium single-page portfolio with projects in React and vanilla JS." />
+<meta name="theme-color" content="#0f1115" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Lekhan Puhania — Portfolio" />
+<meta property="og:description" content="Crafting clean, premium web experiences. View my work and get in touch." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://<your-vercel-domain>/" />
+
+<!-- JSON-LD (Person) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Lekhan Puhania",
+  "jobTitle": "Web Developer & Designer",
+  "url": "https://<your-vercel-domain>/",
+  "sameAs": [
+    "https://github.com/lekhan29"
+  ]
+}
+</script>
+
+
+  <!-- Fonts & Icons (no images used) -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+  <!-- AOS (scroll animations) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="site-header" id="top">
+    <nav class="nav">
+      <a class="logo" href="#home">LEKHAN</a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-inner" data-aos="fade-up">
+      <p class="eyebrow">Hello, I’m</p>
+      <h1 class="title">Lekhan Puhania</h1>
+      <h2 class="subtitle">Web Developer & Designer</h2>
+      <p class="lede">
+        Crafting clean, premium web experiences that blend creativity with performance.
+      </p>
+      <div class="cta">
+        <a href="#portfolio" class="btn btn-primary"><i class="fa-solid fa-briefcase"></i> View My Work</a>
+        <a href="#contact" class="btn btn-outline"><i class="fa-solid fa-paper-plane"></i> Hire Me</a>
+      </div>
+    </div>
+    <div class="hero-bg"></div>
+  </section>
+
+  <!-- (Empty shells for upcoming steps; we’ll fill these next) -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="about-grid" data-aos="fade-up">
+        <div class="about-copy">
+          <p class="eyebrow">About Me</p>
+          <h3 class="h3">Designer & Front-End Dev with a premium, minimal approach</h3>
+          <p class="about-lede">
+            I’m <strong>Lekhan</strong> — a web designer & developer who blends clean aesthetics with 
+            practical UX. My style is influenced by premium brands (Apple, Prada, Aldo): simple, 
+            restrained, and crafted to feel high-end.
+          </p>
+          <ul class="about-points">
+            <li>Background in <strong>Computer Programming (Georgian)</strong> and <strong>Web Design & Development (Humber)</strong>.</li>
+            <li>Focus areas: <strong>Branding</strong>, <strong>Advertising</strong>, and polished <strong>UI</strong>.</li>
+            <li>Experimental, collaborative, and always iterating for better outcomes.</li>
+            <li>Part-time bartender—obsessed with presentation & detail (yes, even cocktails).</li>
+          </ul>
+  
+          <div class="meta-cards">
+            <div class="meta">
+              <span class="label">Goal</span>
+              <span class="value">Grow into a top designer</span>
+            </div>
+            <div class="meta">
+              <span class="label">Strength</span>
+              <span class="value">Clean layouts • Premium feel</span>
+            </div>
+            <div class="meta">
+              <span class="label">Based</span>
+              <span class="value">GTA, Canada</span>
+            </div>
+          </div>
+  
+          <div class="about-cta">
+            <a class="btn btn-primary" href="#portfolio"><i class="fa-solid fa-briefcase"></i> See Portfolio</a>
+            <a class="btn btn-outline" href="assets/lekhan-resume.pdf" download>
+              <i class="fa-solid fa-file-arrow-down"></i> Download CV
+            </a>
+          </div>
+        </div>
+  
+        <div class="about-facts">
+          <div class="fact">
+            <span class="fact-value">Premium</span>
+            <span class="fact-label">Design Language</span>
+          </div>
+          <div class="fact">
+            <span class="fact-value">Minimal</span>
+            <span class="fact-label">Visual System</span>
+          </div>
+          <div class="fact">
+            <span class="fact-value">Collaborative</span>
+            <span class="fact-label">Workflow</span>
+          </div>
+          <div class="fact">
+            <span class="fact-value">Iterative</span>
+            <span class="fact-label">Problem Solving</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <section id="services" class="section services">
+    <div class="container">
+      <p class="eyebrow">My Services</p>
+      <h3 class="h3">Focused, premium work that feels intentional</h3>
+  
+      <div class="services-grid" data-aos="fade-up">
+        <article class="service-card">
+          <div class="svc-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+          <h4 class="svc-title">Branding & Identity</h4>
+          <p class="svc-copy">Logos, typography, and systems with a minimal, high-end voice inspired by premium brands.</p>
+          <ul class="svc-points">
+            <li>Logo & mark systems</li>
+            <li>Color & type guidelines</li>
+            <li>Style guides</li>
+          </ul>
+        </article>
+  
+        <article class="service-card">
+          <div class="svc-icon"><i class="fa-solid fa-display"></i></div>
+          <h4 class="svc-title">Web Design</h4>
+          <p class="svc-copy">Clean, responsive interfaces that prioritize clarity, hierarchy, and polish.</p>
+          <ul class="svc-points">
+            <li>Marketing sites</li>
+            <li>Landing pages</li>
+            <li>Accessibility pass</li>
+          </ul>
+        </article>
+  
+        <article class="service-card">
+          <div class="svc-icon"><i class="fa-solid fa-bezier-curve"></i></div>
+          <h4 class="svc-title">UI / UX</h4>
+          <p class="svc-copy">Flows and components that feel premium and purposeful—less noise, more intent.</p>
+          <ul class="svc-points">
+            <li>Wireframes & prototypes</li>
+            <li>Design systems</li>
+            <li>Usability refinements</li>
+          </ul>
+        </article>
+  
+        <article class="service-card">
+          <div class="svc-icon"><i class="fa-solid fa-bullhorn"></i></div>
+          <h4 class="svc-title">Advertising</h4>
+          <p class="svc-copy">Campaign visuals that carry brand tone across web and social with consistency.</p>
+          <ul class="svc-points">
+            <li>Social kits</li>
+            <li>Campaign concepts</li>
+            <li>Creative direction</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+  
+  <section id="skills" class="section skills">
+    <div class="container">
+      <p class="eyebrow">My Skills</p>
+      <h3 class="h3">A balanced blend of design taste and front-end craft</h3>
+  
+      <div class="skills-grid" data-aos="fade-up">
+        <!-- Column A -->
+        <div class="skills-col">
+          <div class="skill">
+            <div class="skill-head">
+              <span>HTML / CSS</span><span class="skill-val">95%</span>
+            </div>
+            <div class="skill-bar"><span data-width="95"></span></div>
+          </div>
+  
+          <div class="skill">
+            <div class="skill-head">
+              <span>JavaScript</span><span class="skill-val">85%</span>
+            </div>
+            <div class="skill-bar"><span data-width="85"></span></div>
+          </div>
+  
+          <div class="skill">
+            <div class="skill-head">
+              <span>React</span><span class="skill-val">80%</span>
+            </div>
+            <div class="skill-bar"><span data-width="80"></span></div>
+          </div>
+        </div>
+  
+        <!-- Column B -->
+        <div class="skills-col">
+          <div class="skill">
+            <div class="skill-head">
+              <span>Photoshop</span><span class="skill-val">90%</span>
+            </div>
+            <div class="skill-bar"><span data-width="90"></span></div>
+          </div>
+  
+          <div class="skill">
+            <div class="skill-head">
+              <span>Illustrator</span><span class="skill-val">88%</span>
+            </div>
+            <div class="skill-bar"><span data-width="88"></span></div>
+          </div>
+  
+          <div class="skill">
+            <div class="skill-head">
+              <span>Branding / UI</span><span class="skill-val">86%</span>
+            </div>
+            <div class="skill-bar"><span data-width="86"></span></div>
+          </div>
+        </div>
+      </div>
+  
+      <ul class="skill-notes">
+        <li>Strong emphasis on premium, minimal visual language.</li>
+        <li>Comfortable turning design systems into production components.</li>
+        <li>Collaborative, feedback-driven workflow from concept to handoff.</li>
+      </ul>
+    </div>
+  </section>
+  
+  <section id="portfolio" class="section portfolio">
+    <div class="container">
+      <p class="eyebrow">My Work</p>
+      <h3 class="h3">Selected projects that balance clarity, craft, and polish</h3>
+  
+      <!-- Filters -->
+      <div class="filters" data-aos="fade-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web">Web Apps</button>
+        <button class="filter-btn" data-filter="brand">Branding & Sites</button>
+      </div>
+  
+      <!-- Grid -->
+      <div class="portfolio-grid" data-aos="fade-up">
+        <!-- News App -->
+        <article class="work-card" data-cat="web">
+          <div class="work-icon"><i class="fa-solid fa-newspaper"></i></div>
+          <h4 class="work-title">News App</h4>
+          <p class="work-meta">React • API • Real-time</p>
+          <p class="work-copy">Curated headlines with clean UI and robust error handling.</p>
+          <div class="work-cta">
+            <a class="btn btn-primary" href="https://news-app-sand-two.vercel.app/" target="_blank" rel="noreferrer">
+              Live Demo
+            </a>
+          </div>
+        </article>
+  
+        <!-- Movie Watchlist -->
+        <article class="work-card" data-cat="web">
+          <div class="work-icon"><i class="fa-solid fa-film"></i></div>
+          <h4 class="work-title">Movie Watchlist</h4>
+          <p class="work-meta">React • State • LocalStorage</p>
+          <p class="work-copy">Track, filter, and manage a clean list of films to watch.</p>
+          <div class="work-cta">
+            <a class="btn btn-primary" href="https://movie-watchlist-psi-sooty.vercel.app/" target="_blank" rel="noreferrer">
+              Live Demo
+            </a>
+          </div>
+        </article>
+  
+        <!-- QuickTasks (Project 3.1) -->
+        <article class="work-card" data-cat="web">
+          <div class="work-icon"><i class="fa-solid fa-list-check"></i></div>
+          <h4 class="work-title">QuickTasks</h4>
+          <p class="work-meta">Vanilla JS • UX</p>
+          <p class="work-copy">Lightweight to-do + mood tracker with keyboard-friendly flows.</p>
+          <div class="work-cta">
+            <a class="btn btn-primary" href="https://project3-1.vercel.app/" target="_blank" rel="noreferrer">
+              Live Demo
+            </a>
+          </div>
+        </article>
+  
+        <!-- PixelPerfect Studios -->
+        <article class="work-card" data-cat="brand">
+          <div class="work-icon"><i class="fa-solid fa-camera-retro"></i></div>
+          <h4 class="work-title">PixelPerfect Studios</h4>
+          <p class="work-meta">Brand Site • Layout</p>
+          <p class="work-copy">Photography studio site with premium minimal styling.</p>
+          <div class="work-cta">
+            <a class="btn btn-primary" href="https://pixelperfect-studios.vercel.app/" target="_blank" rel="noreferrer">
+              Live Demo
+            </a>
+          </div>
+        </article>
+  
+        <!-- FitZone -->
+        <article class="work-card" data-cat="brand">
+          <div class="work-icon"><i class="fa-solid fa-dumbbell"></i></div>
+          <h4 class="work-title">FitZone</h4>
+          <p class="work-meta">Brand Site • Sections</p>
+          <p class="work-copy">Fitness brand landing with clear sections and motion.</p>
+          <div class="work-cta">
+            <a class="btn btn-primary" href="https://fitzone-mcla.vercel.app/" target="_blank" rel="noreferrer">
+              Live Demo
+            </a>
+          </div>
+        </article>
+  
+        <!-- Elite Fitness -->
+        <article class="work-card" data-cat="brand">
+          <div class="work-icon"><i class="fa-solid fa-bolt"></i></div>
+          <h4 class="work-title">Elite Fitness</h4>
+          <p class="work-meta">Brand Site • Static</p>
+          <p class="work-copy">Simple, fast static site with premium tone and hierarchy.</p>
+          <div class="work-cta">
+            <a class="btn btn-primary" href="https://elite-fitness-kappa.vercel.app/" target="_blank" rel="noreferrer">
+              Live Demo
+            </a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+  
+  <section id="contact" class="section contact">
+    <div class="container">
+      <p class="eyebrow">Get In Touch</p>
+      <h3 class="h3">Let’s talk about your project</h3>
+  
+      <div class="contact-grid" data-aos="fade-up">
+        <!-- Left: details -->
+        <div class="contact-info">
+          <div class="info-row">
+            <i class="fa-solid fa-envelope"></i>
+            <div>
+              <div class="info-label">Email</div>
+              <a class="info-link" href="mailto:lekhan2003puhania@gmai.com">lekhan2003puhania@gmai.com</a>
+            </div>
+          </div>
+          <div class="info-row">
+            <i class="fa-brands fa-github"></i>
+            <div>
+              <div class="info-label">GitHub</div>
+              <a class="info-link" href="https://github.com/lekhan29" target="_blank" rel="noreferrer">github.com/lekhan29</a>
+            </div>
+          </div>
+          <div class="info-note">
+            Prefer email for freelance/roles. I usually reply within a day.
+          </div>
+        </div>
+  
+        <!-- Right: form -->
+        <form id="contactForm" class="contact-form" autocomplete="on">
+          <div class="form-row">
+            <label for="name">Your Name</label>
+            <input id="name" name="name" type="text" required placeholder="Jane Doe" />
+          </div>
+          <div class="form-row">
+            <label for="email">Your Email</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com" />
+          </div>
+          <div class="form-row">
+            <label for="subject">Subject</label>
+            <input id="subject" name="subject" type="text" required placeholder="Let’s work together" />
+          </div>
+          <div class="form-row">
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" rows="5" required placeholder="A bit about your project or goal…"></textarea>
+          </div>
+  
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+            <span id="formStatus" class="form-status" aria-live="polite"></span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+  
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="year"></span> Lekhan Puhania</span>
+      <nav class="footer-nav">
+        <a href="#home">Home</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script>AOS.init({ once: true, duration: 700, easing: 'ease-out' });</script>
+</body>
+</html>
